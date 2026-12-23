@@ -8,4 +8,4 @@ Plain static HTML, served by GitHub Pages from the `main` branch root. No build 
 - `images/` — app screenshots and icon
 - `CNAME` — custom domain for GitHub Pages
 
-When the app is live, swap the "Coming soon" buttons for the App Store link and Apple's official badge.
+App Store: https://apps.apple.com/app/solidvault-photo-vault/id6848186378
